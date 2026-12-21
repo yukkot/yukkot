@@ -1,13 +1,14 @@
-<h1 align="center">Hola, soy Branco Ábalos 👋</h1>
+<h1 align="center">¡Hola! Soy Branco Ábalos</h1>
 
 <!-- Imagen o GIF a la derecha: súbelo a este repo y cambia el nombre del archivo -->
 <img align="right" src="./rudo-munching-rudo-eating.gif" width="200" alt="" />
 
 ### Sobre mí
 
-Estudiante de 4.º año de Ingeniería Civil en Computación e Informática en la Universidad Católica del Norte, con mención en Cloud Computing y DevOps. Me gusta construir software de punta a punta, del backend al frontend.
+Estudiante de 4.º año de Ingeniería Civil en Computación e Informática en la Universidad Católica del Norte, con mención en Cloud Computing y DevOps. Me gusta mucho todo lo relacionado a interactuar con las personas, la docencia y la repostería.
 
 - Actualmente trabajando en una plataforma que integra APIs científicas (Web of Science, Scopus, ORCID, Crossref).
+- También estoy desarrollando una app de trazabilidad con códigos QR para una empresa minera, que registra piezas, estaciones y trabajadores y calcula la eficacia de cada proceso (Python, Google Sheets y Apps Script).
 - Aprendiendo: cloud, DevOps y agentes de IA.
 - Participo activamente en la academia de programación competitiva de la UCN.
 - Buscando práctica profesional desde enero de 2027.
@@ -49,6 +50,11 @@ Estudiante de 4.º año de Ingeniería Civil en Computación e Informática en l
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
 ![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white)
+
+**Automatización**
+
+![Google Sheets](https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white)
+![Apps Script](https://img.shields.io/badge/Apps_Script-4285F4?style=for-the-badge&logo=googleappsscript&logoColor=white)
 
 ## Contacto
 
