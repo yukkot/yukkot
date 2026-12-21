@@ -1,4 +1,4 @@
-<h1 align="center">¡Hola! Soy Branco Ábalos</h1>
+<h1 align="center">Hola!</h1>
 
 <!-- Imagen o GIF a la derecha: súbelo a este repo y cambia el nombre del archivo -->
 <img align="right" src="./rudo-munching-rudo-eating.gif" width="200" alt="" />
