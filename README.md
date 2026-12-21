@@ -1,7 +1,7 @@
 <h1 align="center">Hola, soy Branco Ábalos 👋</h1>
 
 <!-- Imagen o GIF a la derecha: súbelo a este repo y cambia el nombre del archivo -->
-<img align="right" src="./mi-imagen.gif" width="200" alt="" />
+<img align="right" src="./rudo-munching-rudo-eating.gif" width="200" alt="" />
 
 ### Sobre mí
 
